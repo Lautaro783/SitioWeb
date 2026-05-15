@@ -1,0 +1,66 @@
+/* ===== SECCIÓN INTRODUCCIÓN ===== */
+section.Introduccion {
+    border: 2px solid rgb(219, 49, 49);
+    padding: 20px; 
+    margin: 20px;
+    background-color: rgb(255, 0, 0);
+}
+
+section.Introduccion h2 {
+    color: #000000;
+    text-align: center;
+    font-size: 26px;
+}
+
+/* ===== SECCIÓN INFORMADORES ===== */
+section.Informadores {
+    border: 2px solid rgb(49, 100, 219);
+    padding: 20px;
+    margin: 20px;
+    background-color: #ff3737;
+}
+
+section.Informadores h2 {
+    color: #0000cc;
+    text-align: center;
+    font-size: 30px;
+}
+
+body {
+    background-color: rgb(255, 136, 0);
+}
+
+header {
+    background-color: rgb(250, 122, 1);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+div.Nacionalistas {
+    background-image: url('gmi/descarga\ \(3\).png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.Nacionalistas {
+  font-family: 'Times New Roman', serif;
+  color: #FFFF00;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.7);
+  font-size: 18px;
+}
+
+div.Comunistas {
+    background-image: url('gmi/descarga.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+
+.Comunistas {
+  font-family: 'Times New Roman', serif;
+  color: #FFFF00;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.7);
+  font-size: 18px;
+}
